@@ -1,0 +1,90 @@
+<svg width="900" height="245" viewBox="0 0 900 245" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="termBg" x1="0" y1="0" x2="900" y2="245" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1117"/>
+      <stop offset="100%" stop-color="#111824"/>
+    </linearGradient>
+    <clipPath id="termClip">
+      <rect width="900" height="245" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <style>
+    .cmd { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 13px; font-weight: 700; fill: #3FB950; }
+    .arg { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 13px; fill: #F0F6FC; }
+    .key { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 13px; fill: #58A6FF; }
+    .val { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 13px; fill: #C9D1D9; }
+    .str { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 13px; fill: #A5D6FF; }
+    .muted { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 12px; fill: #8B949E; }
+    .badge { font-family: 'JetBrains Mono', Consolas, monospace; font-size: 11px; font-weight: 600; fill: #F0F6FC; }
+    @keyframes blink {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+    @keyframes barFill1 {
+      0% { width: 0px; }
+      100% { width: 225px; }
+    }
+    @keyframes barFill2 {
+      0% { width: 0px; }
+      100% { width: 210px; }
+    }
+    @keyframes barFill3 {
+      0% { width: 0px; }
+      100% { width: 195px; }
+    }
+    .blink { animation: blink 1s infinite; }
+    .b1 { animation: barFill1 1.4s ease-out forwards; }
+    .b2 { animation: barFill2 1.6s ease-out forwards; }
+    .b3 { animation: barFill3 1.8s ease-out forwards; }
+  </style>
+
+  <g clip-path="url(#termClip)">
+    <rect width="900" height="245" fill="url(#termBg)"/>
+    <!-- Titlebar -->
+    <rect width="900" height="34" fill="#161B22"/>
+    <line x1="0" y1="34" x2="900" y2="34" stroke="#30363D" stroke-width="1"/>
+    <circle cx="22" cy="17" r="5" fill="#FF5F56"/>
+    <circle cx="38" cy="17" r="5" fill="#FFBD2E"/>
+    <circle cx="54" cy="17" r="5" fill="#27C93F"/>
+    <text x="380" y="21" class="muted">neofetch --user devesh063</text>
+
+    <!-- Left Column: Terminal Profile -->
+    <text x="26" y="64" class="cmd">➜</text>
+    <text x="44" y="64" class="arg">cat developer.json</text>
+
+    <text x="26" y="92" class="val">{</text>
+    <text x="46" y="114" class="key">"name"</text><text x="102" y="114" class="val">:</text> <text x="116" y="114" class="str">"Devesh Chauhan"</text><text x="252" y="114" class="val">,</text>
+    <text x="46" y="136" class="key">"role"</text><text x="102" y="136" class="val">:</text> <text x="116" y="136" class="str">"Full-Stack &amp; Backend Engineer"</text><text x="372" y="136" class="val">,</text>
+    <text x="46" y="158" class="key">"stack"</text><text x="110" y="158" class="val">:</text> <text x="124" y="158" class="str">["C++", "Python", "JS/TS", "Node", "Django"]</text><text x="480" y="158" class="val">,</text>
+    <text x="46" y="180" class="key">"mindset"</text><text x="126" y="180" class="val">:</text> <text x="140" y="180" class="str">"Ship clean code, scale reliably"</text>
+    <text x="26" y="202" class="val">}</text>
+
+    <text x="26" y="228" class="cmd">➜</text>
+    <rect class="blink" x="44" y="215" width="8" height="15" rx="1" fill="#58A6FF"/>
+
+    <!-- Vertical Divider -->
+    <line x1="540" y1="50" x2="540" y2="225" stroke="#21262D" stroke-width="1.5"/>
+
+    <!-- Right Column: Focus Metrics -->
+    <text x="568" y="64" class="key">ENGINEERING FOCUS</text>
+    <text x="568" y="84" class="muted">Core domains &amp; daily craft</text>
+
+    <!-- Bar 1 -->
+    <text x="568" y="114" class="badge">Backend &amp; API Architecture</text>
+    <rect x="568" y="122" width="290" height="9" rx="4.5" fill="#21262D"/>
+    <rect class="b1" x="568" y="122" width="225" height="9" rx="4.5" fill="#58A6FF"/>
+
+    <!-- Bar 2 -->
+    <text x="568" y="156" class="badge">Full-Stack Web Engineering</text>
+    <rect x="568" y="164" width="290" height="9" rx="4.5" fill="#21262D"/>
+    <rect class="b2" x="568" y="164" width="210" height="9" rx="4.5" fill="#3FB950"/>
+
+    <!-- Bar 3 -->
+    <text x="568" y="198" class="badge">Algorithms &amp; Systems (C/C++)</text>
+    <rect x="568" y="206" width="290" height="9" rx="4.5" fill="#21262D"/>
+    <rect class="b3" x="568" y="206" width="195" height="9" rx="4.5" fill="#A371F7"/>
+
+    <rect x="0.5" y="0.5" width="899" height="244" rx="14" stroke="#30363D" stroke-width="1" fill="none"/>
+  </g>
+</svg>
